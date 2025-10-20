@@ -524,7 +524,7 @@ if __name__ == "__main__":
     
     # reading in the observations
     obsstar = obspuls(star,obsfile)
-    
+    print("whatev")
     # preparing the output directory and lo file if the path in the inlist 
     # exists
     if(os.path.exists(output_dir)):
